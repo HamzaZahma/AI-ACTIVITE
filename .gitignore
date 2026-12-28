@@ -1,0 +1,29 @@
+# Environnement / secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Caches Python / Jupyter / LangGraph
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.langgraph_api/
+.streamlit/secrets.toml
+
+# Index vectoriels et fichiers générés
+vectorstore/
+*.faiss
+*.pkl
+doc.txt
+
+# Support du cours (non redistribué) : à placer manuellement dans data/pdfs/
+data/pdfs/*.pdf
+
+# Fichiers temporaires / OS
+*.log
+*.tmp
+*~
+.DS_Store
+Thumbs.db
